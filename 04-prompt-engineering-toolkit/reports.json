@@ -1,0 +1,14 @@
+[
+  "The app crashes every single time I tap the Save button on the profile settings page. I'm on iPhone 13 running iOS 17.2. This is super urgent — no user can save their profile at all. Happens 100% of the time.",
+  "Sometimes the dashboard takes forever to load, maybe once every 10 uses. It seems to happen more on mobile but I can't reproduce it on demand. It's annoying but not completely blocking.",
+  "The export to CSV feature completely fails when the dataset has more than 1000 rows — I just get a blank file every single time. Medium priority I guess since most users have small datasets, but our enterprise clients are impacted.",
+  "There's a small typo on the About page — it says 'Welocome to our platform' instead of 'Welcome to our platform'. Very minor cosmetic thing, low priority.",
+  "Users cannot log in if their password contains special characters like @, #, or $. I've tried with multiple accounts and it fails consistently. This is blocking all enterprise customers who use our SSO integration.",
+  "The notification badge count doesn't update in real-time after a new message arrives. Users have to manually refresh the page to see the correct count. Happens every time on Chrome and Firefox, tested on Windows and Mac.",
+  "When dark mode is toggled on, the text inside dropdown menus renders as black on a dark background, making it completely unreadable. Reproducible every single time on any browser and OS.",
+  "The payment checkout page throws a 500 internal server error whenever a user tries to apply a discount coupon code. Tried with three different valid coupon codes and all fail every time. This is critical — we are losing sales.",
+  "After uploading a profile picture, the old image still shows in the top navigation bar until the user hard-refreshes the page. Happens consistently on all browsers but fixes itself after Ctrl+F5.",
+  "The mobile app drains the phone battery extremely fast — about 40% battery in 30 minutes even when the app is just open in the foreground doing nothing. Reported by multiple users on Android. Not sure how to reproduce consistently.",
+  "Search results do not respect the date filter. When I filter by 'last 7 days', results from 3 months ago still appear. Happens 100% of the time regardless of what date range I select.",
+  "The admin panel becomes completely inaccessible after a user with read-only permissions logs out. Other admin users get a blank white screen until the server is restarted. This is urgent and reproducible every single time."
+]

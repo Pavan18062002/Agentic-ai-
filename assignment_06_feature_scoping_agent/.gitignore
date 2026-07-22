@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+
+# Real secrets - never commit
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini

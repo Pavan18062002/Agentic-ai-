@@ -1,0 +1,1 @@
+Trunk-based development is a source-control strategy where small teams commit frequently to a shared main branch instead of maintaining long-lived feature branches. Teams adopt it because it reduces merge conflicts, shortens feedback loops, and makes integration faster and safer. It also helps continuous delivery practices by keeping the codebase closer to a releasable state.

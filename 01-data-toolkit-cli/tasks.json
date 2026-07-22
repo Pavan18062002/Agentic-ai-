@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "title": "Set up CI/CD pipeline",
+    "assignee": "Pavan",
+    "story_points": 8,
+    "status": "done",
+    "tags": [
+      "devops",
+      "backend"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Fix login redirect bug",
+    "assignee": "Sai",
+    "story_points": 3,
+    "status": "todo",
+    "tags": [
+      "backend",
+      "auth"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Design database schema",
+    "assignee": "Leena",
+    "story_points": 5,
+    "status": "done",
+    "tags": [
+      "backend",
+      "database"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Implement JWT authentication",
+    "assignee": "Pavan",
+    "story_points": 8,
+    "status": "in_progress",
+    "tags": [
+      "backend",
+      "auth",
+      "security"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Write API documentation",
+    "assignee": "Sai",
+    "story_points": 3,
+    "status": "todo",
+    "tags": [
+      "docs"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Add rate limiting middleware",
+    "assignee": "Leena",
+    "story_points": 5,
+    "status": "blocked",
+    "tags": [
+      "backend",
+      "security"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Fix payment gateway timeout",
+    "assignee": "Pavan",
+    "story_points": 13,
+    "status": "in_progress",
+    "tags": [
+      "backend",
+      "payments"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Refactor user service",
+    "assignee": "Sai",
+    "story_points": 8,
+    "status": "todo",
+    "tags": [
+      "backend",
+      "refactor"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Add email notifications",
+    "assignee": "Leena",
+    "story_points": 5,
+    "status": "todo",
+    "tags": [
+      "backend",
+      "notifications"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Write unit tests for auth module",
+    "assignee": "Pavan",
+    "story_points": 5,
+    "status": "todo",
+    "tags": [
+      "testing",
+      "auth"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Set up logging infrastructure",
+    "assignee": "Sai",
+    "story_points": 3,
+    "status": "done",
+    "tags": [
+      "devops",
+      "backend"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Optimise database queries",
+    "assignee": "Leena",
+    "story_points": 8,
+    "status": "blocked",
+    "tags": [
+      "backend",
+      "database",
+      "performance"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Create admin dashboard API",
+    "assignee": "Pavan",
+    "story_points": 8,
+    "status": "todo",
+    "tags": [
+      "backend",
+      "admin"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Implement password reset flow",
+    "assignee": "Sai",
+    "story_points": 5,
+    "status": "in_progress",
+    "tags": [
+      "backend",
+      "auth"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Deploy staging environment",
+    "assignee": "Leena",
+    "story_points": 3,
+    "status": "done",
+    "tags": [
+      "devops"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Build search functionality",
+    "assignee": "Mohan",
+    "story_points": 8,
+    "status": "todo",
+    "tags": [
+      "backend",
+      "search"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Integrate third party analytics",
+    "assignee": "Mohan",
+    "story_points": 5,
+    "status": "in_progress",
+    "tags": [
+      "backend",
+      "analytics"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Design onboarding API flow",
+    "assignee": "Vinutha",
+    "story_points": 5,
+    "status": "todo",
+    "tags": [
+      "backend",
+      "onboarding"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Write integration tests for payments",
+    "assignee": "Vinutha",
+    "story_points": 8,
+    "status": "blocked",
+    "tags": [
+      "testing",
+      "payments"
+    ]
+  }
+]

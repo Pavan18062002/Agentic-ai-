@@ -1,0 +1,16 @@
+
+LangChain is an open-source framework for building applications powered by large language models (LLMs).
+It provides modular components for chaining together LLM calls, memory, tools, and data sources.
+
+Core components of LangChain:
+- LLMs and Chat Models: Wrappers for models like GPT-4, Claude, Gemini
+- Prompt Templates: Reusable templates for structuring prompts
+- Chains: Sequences of calls to LLMs or other utilities
+- Memory: Persist state between chain or agent calls
+- Retrievers: Fetch relevant documents from vector stores
+
+LangChain integrates with vector databases such as FAISS, Pinecone, Chroma, and Weaviate.
+It supports document loaders for PDF, HTML, CSV, Notion, Google Drive, and more.
+
+LangGraph is an extension of LangChain that enables building stateful, multi-actor applications
+using graph-based workflows with nodes and edges.

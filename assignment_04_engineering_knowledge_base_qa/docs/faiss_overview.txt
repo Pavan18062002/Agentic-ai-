@@ -1,0 +1,20 @@
+
+FAISS (Facebook AI Similarity Search) is a library developed by Meta for efficient similarity search
+and clustering of dense vectors.
+
+Key features of FAISS:
+- Fast nearest-neighbor search at scale
+- Supports billion-scale vector datasets
+- CPU and GPU implementations available
+- Multiple index types for different speed/accuracy tradeoffs
+
+In LangChain, FAISS is used as a local vector store to:
+1. Store document embeddings after ingestion
+2. Retrieve the most semantically similar chunks for a given query
+3. Power Retrieval-Augmented Generation (RAG) pipelines
+
+FAISS indexes can be saved to disk using save_local() and loaded using load_local().
+This allows ingestion to happen once and retrieval to happen many times without re-embedding.
+
+OpenAI embeddings convert text into high-dimensional vectors (1536 dimensions for text-embedding-ada-002).
+These vectors capture semantic meaning, allowing similar content to be found even with different wording.

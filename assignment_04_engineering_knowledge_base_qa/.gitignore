@@ -1,0 +1,19 @@
+
+# FAISS binary index — do not commit, use ingest_runner.py to rebuild
+faiss_index/
+
+# Environment variables — never commit real keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE files
+.vscode/
+.idea/

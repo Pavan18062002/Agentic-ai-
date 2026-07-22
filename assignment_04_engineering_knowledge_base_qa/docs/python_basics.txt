@@ -1,0 +1,15 @@
+
+Python is a high-level, interpreted programming language known for its simplicity and readability.
+It supports multiple programming paradigms including procedural, object-oriented, and functional programming.
+
+Key features of Python:
+- Dynamic typing
+- Automatic memory management (garbage collection)
+- Extensive standard library
+- Large ecosystem of third-party packages via pip
+
+Python uses indentation to define code blocks instead of curly braces.
+Common data types include integers, floats, strings, lists, tuples, sets, and dictionaries.
+
+Python virtual environments allow developers to isolate project dependencies using venv or virtualenv.
+The pip tool is used to install packages from the Python Package Index (PyPI).

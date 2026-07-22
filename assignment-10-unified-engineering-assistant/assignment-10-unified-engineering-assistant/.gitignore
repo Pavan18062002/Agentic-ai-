@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+project_management.db
+faiss_index/
+langgraph_memory/
+.pytest_cache/
+.venv/

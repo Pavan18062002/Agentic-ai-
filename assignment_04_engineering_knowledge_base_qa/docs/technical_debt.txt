@@ -1,0 +1,1 @@
+Technical debt accumulates when teams take shortcuts to deliver quickly, such as skipping tests, copying code, or postponing refactoring. It grows over time when these shortcuts are repeated and documentation is left behind. Teams should address it by prioritizing refactoring, writing automated tests, and allocating time in each iteration to improve maintainability.

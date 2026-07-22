@@ -1,0 +1,8 @@
+fastapi==0.139.2
+uvicorn==0.51.0
+httpx==0.28.1
+langgraph==1.2.9
+openai==2.46.0
+python-dotenv==1.2.2
+pydantic==2.13.4
+typing_extensions==4.16.0
